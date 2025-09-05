@@ -1,0 +1,1 @@
+alert("ACCEPT ALL THE COOKIES")
